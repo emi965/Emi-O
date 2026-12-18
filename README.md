@@ -1,5 +1,6 @@
 # Emi-O
 About Me
+https://emi965.github.io/Updated-Portfolio/
 
 - Certifications: CompTIA Security+ , Cisco Junior Cybersecurity Analyst, Microsoft Azure, Governance, Risk and Compliance.
 - Technical skills: Python, Java, SQL, Azure, Linux, PowerShell, Wireshark, MITRE Caldera and API testing.
